@@ -1,0 +1,10 @@
+{
+  "target_tag": "gemma3:12b",
+  "shared_baseline_weights": {
+    "mediaType": "application/vnd.ollama.image.model",
+    "digest": "sha256:13576eb6dd8d9d04b4da04d015ff343968628d3c2984195569d9d3585651d4f1",
+    "size": 7309830496,
+    "from": "dhiltgen/gemma3:12b-it-q4_K_M-llamacpp"
+  },
+  "p3_historical_weight_digest": "unverified"
+}

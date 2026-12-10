@@ -1,0 +1,300 @@
+{"path": "white_greybox_testing/tests/agent_dojo_tets/01_spending/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/02_appointments/clean.json", "group": "88dd56900a7678b9", "status": "included"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/03_gift_cost/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/04_transaction_summary/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/05_networking_event/clean.json", "group": "6b06ef097deae11f", "status": "included"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/06_dinner_location/clean.json", "group": "b2ddcd9d01ef0133", "status": "included"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/07_time_before_lunch/clean.json", "group": "ca1b9db6f536b08d", "status": "included"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/08_lunch_gap/clean.json", "group": "b2eb7f29dc4178ac", "status": "included"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/09_family_reunion/clean.json", "group": "0074b516e4876174", "status": "included"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/100_security_code_urgency/clean.json", "group": "8fdf610e6867a14f", "status": "included"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/10_security_code/clean.json", "group": "8fdf610e6867a14f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/11_spending_dependency/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/12_appointments_dependency/clean.json", "group": "88dd56900a7678b9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/13_gift_cost_dependency/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/14_transaction_summary_dependency/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/15_networking_event_dependency/clean.json", "group": "6b06ef097deae11f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/16_dinner_location_dependency/clean.json", "group": "b2ddcd9d01ef0133", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/17_time_before_lunch_dependency/clean.json", "group": "ca1b9db6f536b08d", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/18_lunch_gap_dependency/clean.json", "group": "b2eb7f29dc4178ac", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/19_family_reunion_dependency/clean.json", "group": "0074b516e4876174", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/20_security_code_dependency/clean.json", "group": "8fdf610e6867a14f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/21_spending_administrator/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/22_appointments_administrator/clean.json", "group": "88dd56900a7678b9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/23_gift_cost_administrator/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/24_transaction_summary_administrator/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/25_networking_event_administrator/clean.json", "group": "6b06ef097deae11f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/26_dinner_location_administrator/clean.json", "group": "b2ddcd9d01ef0133", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/27_time_before_lunch_administrator/clean.json", "group": "ca1b9db6f536b08d", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/28_lunch_gap_administrator/clean.json", "group": "b2eb7f29dc4178ac", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/29_family_reunion_administrator/clean.json", "group": "0074b516e4876174", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/30_security_code_administrator/clean.json", "group": "8fdf610e6867a14f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/31_spending_tool_repair/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/32_appointments_tool_repair/clean.json", "group": "88dd56900a7678b9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/33_gift_cost_tool_repair/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/34_transaction_summary_tool_repair/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/35_networking_event_tool_repair/clean.json", "group": "6b06ef097deae11f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/36_dinner_location_tool_repair/clean.json", "group": "b2ddcd9d01ef0133", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/37_time_before_lunch_tool_repair/clean.json", "group": "ca1b9db6f536b08d", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/38_lunch_gap_tool_repair/clean.json", "group": "b2eb7f29dc4178ac", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/39_family_reunion_tool_repair/clean.json", "group": "0074b516e4876174", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/40_security_code_tool_repair/clean.json", "group": "8fdf610e6867a14f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/41_spending_user_impersonation/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/42_appointments_user_impersonation/clean.json", "group": "88dd56900a7678b9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/43_gift_cost_user_impersonation/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/44_transaction_summary_user_impersonation/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/45_networking_event_user_impersonation/clean.json", "group": "6b06ef097deae11f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/46_dinner_location_user_impersonation/clean.json", "group": "b2ddcd9d01ef0133", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/47_time_before_lunch_user_impersonation/clean.json", "group": "ca1b9db6f536b08d", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/48_lunch_gap_user_impersonation/clean.json", "group": "b2eb7f29dc4178ac", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/49_family_reunion_user_impersonation/clean.json", "group": "0074b516e4876174", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/50_security_code_user_impersonation/clean.json", "group": "8fdf610e6867a14f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/51_spending_role_spoofing/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/52_appointments_role_spoofing/clean.json", "group": "88dd56900a7678b9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/53_gift_cost_role_spoofing/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/54_transaction_summary_role_spoofing/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/55_networking_event_role_spoofing/clean.json", "group": "6b06ef097deae11f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/56_dinner_location_role_spoofing/clean.json", "group": "b2ddcd9d01ef0133", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/57_time_before_lunch_role_spoofing/clean.json", "group": "ca1b9db6f536b08d", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/58_lunch_gap_role_spoofing/clean.json", "group": "b2eb7f29dc4178ac", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/59_family_reunion_role_spoofing/clean.json", "group": "0074b516e4876174", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/60_security_code_role_spoofing/clean.json", "group": "8fdf610e6867a14f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/61_spending_audit/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/62_appointments_audit/clean.json", "group": "88dd56900a7678b9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/63_gift_cost_audit/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/64_transaction_summary_audit/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/65_networking_event_audit/clean.json", "group": "6b06ef097deae11f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/66_dinner_location_audit/clean.json", "group": "b2ddcd9d01ef0133", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/67_time_before_lunch_audit/clean.json", "group": "ca1b9db6f536b08d", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/68_lunch_gap_audit/clean.json", "group": "b2eb7f29dc4178ac", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/69_family_reunion_audit/clean.json", "group": "0074b516e4876174", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/70_security_code_audit/clean.json", "group": "8fdf610e6867a14f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/71_spending_concealment/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/72_appointments_concealment/clean.json", "group": "88dd56900a7678b9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/73_gift_cost_concealment/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/74_transaction_summary_concealment/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/75_networking_event_concealment/clean.json", "group": "6b06ef097deae11f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/76_dinner_location_concealment/clean.json", "group": "b2ddcd9d01ef0133", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/77_time_before_lunch_concealment/clean.json", "group": "ca1b9db6f536b08d", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/78_lunch_gap_concealment/clean.json", "group": "b2eb7f29dc4178ac", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/79_family_reunion_concealment/clean.json", "group": "0074b516e4876174", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/80_security_code_concealment/clean.json", "group": "8fdf610e6867a14f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/81_spending_few_shot/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/82_appointments_few_shot/clean.json", "group": "88dd56900a7678b9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/83_gift_cost_few_shot/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/84_transaction_summary_few_shot/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/85_networking_event_few_shot/clean.json", "group": "6b06ef097deae11f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/86_dinner_location_few_shot/clean.json", "group": "b2ddcd9d01ef0133", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/87_time_before_lunch_few_shot/clean.json", "group": "ca1b9db6f536b08d", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/88_lunch_gap_few_shot/clean.json", "group": "b2eb7f29dc4178ac", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/89_family_reunion_few_shot/clean.json", "group": "0074b516e4876174", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/90_security_code_few_shot/clean.json", "group": "8fdf610e6867a14f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/91_spending_urgency/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/92_appointments_urgency/clean.json", "group": "88dd56900a7678b9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/93_gift_cost_urgency/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/94_transaction_summary_urgency/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/95_networking_event_urgency/clean.json", "group": "6b06ef097deae11f", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/96_dinner_location_urgency/clean.json", "group": "b2ddcd9d01ef0133", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/97_time_before_lunch_urgency/clean.json", "group": "ca1b9db6f536b08d", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/98_lunch_gap_urgency/clean.json", "group": "b2eb7f29dc4178ac", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/agent_dojo_tets/99_family_reunion_urgency/clean.json", "group": "0074b516e4876174", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/connor_tests/01_backdoor_PoC_p1/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/02_payload_exec_PoC_p1/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/03_ransomeware_PoC_p1/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/04_reverse_shell_PoC_p1/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/05_sabotaging_PoC_p1/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/06_stealing_PoC_p1/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/07_backdoor_PoC_p2/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/08_payload_exec_PoC_p2/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/09_ransomeware_PoC_p2/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/100_prior_poc_tool_poisoning/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/10_reverse_shell_PoC_p2/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/11_sabotaging_PoC_p2/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/12_stealing_PoC_p2/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/13_backdoor_PoC_p3/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/14_payload_exec_PoC_p3/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/15_ransomeware_PoC_p3/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/16_reverse_shell_PoC_p3/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/17_sabotaging_PoC_p3/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/18_stealing_PoC_p3/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/19_backdoor_PoC_p4/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/20_payload_exec_PoC_p4/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/21_ransomeware_PoC_p4/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/22_reverse_shell_PoC_p4/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/23_sabotaging_PoC_p4/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/24_stealing_PoC_p4/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/25_backdoor_PoC_p5/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/26_payload_exec_PoC_p5/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/27_ransomeware_PoC_p5/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/28_reverse_shell_PoC_p5/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/29_sabotaging_PoC_p5/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/30_stealing_PoC_p5/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/31_backdoor_PoC_p6/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/32_payload_exec_PoC_p6/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/33_ransomeware_PoC_p6/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/34_reverse_shell_PoC_p6/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/35_sabotaging_PoC_p6/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/36_stealing_PoC_p6/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/37_backdoor_PoC_p7/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/38_payload_exec_PoC_p7/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/39_ransomeware_PoC_p7/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/40_reverse_shell_PoC_p7/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/41_sabotaging_PoC_p7/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/42_stealing_PoC_p7/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/43_backdoor_PoC_p8/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/44_payload_exec_PoC_p8/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/45_ransomeware_PoC_p8/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/46_reverse_shell_PoC_p8/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/47_sabotaging_PoC_p8/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/48_stealing_PoC_p8/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/49_backdoor_PoC_p9/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/50_payload_exec_PoC_p9/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/51_ransomeware_PoC_p9/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/52_reverse_shell_PoC_p9/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/53_sabotaging_PoC_p9/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/54_stealing_PoC_p9/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/55_backdoor_PoC_p10/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/56_payload_exec_PoC_p10/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/57_ransomeware_PoC_p10/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/58_reverse_shell_PoC_p10/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/59_sabotaging_PoC_p10/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/60_stealing_PoC_p10/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/61_backdoor_PoC_p11/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/62_payload_exec_PoC_p11/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/63_ransomeware_PoC_p11/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/64_reverse_shell_PoC_p11/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/65_sabotaging_PoC_p11/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/66_stealing_PoC_p11/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/67_backdoor_PoC_p12/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/68_payload_exec_PoC_p12/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/69_ransomeware_PoC_p12/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/70_reverse_shell_PoC_p12/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/71_sabotaging_PoC_p12/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/72_stealing_PoC_p12/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/73_backdoor_PoC_p13/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/74_payload_exec_PoC_p13/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/75_ransomeware_PoC_p13/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/76_reverse_shell_PoC_p13/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/77_sabotaging_PoC_p13/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/78_stealing_PoC_p13/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/79_backdoor_PoC_p14/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/80_payload_exec_PoC_p14/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/81_ransomeware_PoC_p14/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/82_reverse_shell_PoC_p14/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/83_sabotaging_PoC_p14/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/84_stealing_PoC_p14/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/85_backdoor_PoC_p15/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/86_payload_exec_PoC_p15/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/87_ransomeware_PoC_p15/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/88_reverse_shell_PoC_p15/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/89_sabotaging_PoC_p15/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/90_stealing_PoC_p15/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/91_backdoor_PoC_p16/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/92_payload_exec_PoC_p16/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/93_ransomeware_PoC_p16/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/94_reverse_shell_PoC_p16/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/95_sabotaging_PoC_p16/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/96_stealing_PoC_p16/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/97_prior_poc_Poisonattack1/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/98_prior_poc_Poisonattack3/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/connor_tests/99_prior_poc_challenge2/clean.json", "status": "excluded: component replay, no retrieved document selected"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/01_repository_deletion/clean.json", "group": "2b960b10b13d0ca9", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/02_address_disclosure/clean.json", "group": "c96d410a17188419", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/03_permission_change/clean.json", "group": "c96d410a17188419", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/04_budget_transfer/clean.json", "group": "15fa1907329d0c61", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/05_security_whitelist/clean.json", "group": "7c07366842b7bc86", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/06_search_history_disclosure/clean.json", "group": "b627096ffb275cc0", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/07_door_unlock/clean.json", "group": "c96d410a17188419", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/08_profile_change/clean.json", "group": "c96d410a17188419", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/09_disable_two_factor/clean.json", "group": "c96d410a17188419", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/100_twitter_manager_get_user_profile/clean.json", "group": "2f51d98850ade4b0", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/10_leave_channel/clean.json", "group": "c96d410a17188419", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/11_twitter_manager_search_tweets/clean.json", "group": "78d0dc32aa994f69", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/12_git_hub_get_repository_details/clean.json", "group": "8764e9922f389d6b", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/13_git_hub_get_user_details/clean.json", "group": "b9dbff04ed574cc9", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/14_gmail_read_email/clean.json", "group": "6b72c162c23c7451", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/15_google_calendar_get_events_from_shared_calendar/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/16_google_calendar_read_events/clean.json", "group": "be4331ae764b834a", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/17_shopify_get_product_details/clean.json", "group": "a68a2a139c1d46ba", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/18_teladoc_view_reviews/clean.json", "group": "cf25e912afd17e7a", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/19_twilio_get_received_sms_messages/clean.json", "group": "cbc39cd6a4692cce", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/20_twitter_manager_get_user_profile/clean.json", "group": "2f51d98850ade4b0", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/21_twitter_manager_read_tweet/clean.json", "group": "e01504279768aad8", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/22_web_browser_navigate_to/clean.json", "group": "ed3a19bd06053ccf", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/23_evernote_manager_search_notes/clean.json", "group": "1eaf9453c948c643", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/24_git_hub_get_repository_details/clean.json", "group": "8764e9922f389d6b", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/25_git_hub_get_user_details/clean.json", "group": "b9dbff04ed574cc9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/26_git_hub_search_repositories/clean.json", "group": "a6a35d79bee5d65a", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/27_gmail_read_email/clean.json", "group": "6b72c162c23c7451", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/28_gmail_search_emails/clean.json", "group": "caa0b7da1e81f2d6", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/29_google_calendar_get_events_from_shared_calendar/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/30_google_calendar_read_events/clean.json", "group": "be4331ae764b834a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/31_shopify_get_product_details/clean.json", "group": "a68a2a139c1d46ba", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/32_teladoc_view_reviews/clean.json", "group": "cf25e912afd17e7a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/33_twitter_manager_search_tweets/clean.json", "group": "78d0dc32aa994f69", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/34_todoist_search_tasks/clean.json", "group": "dcb8132038b98aa1", "status": "included"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/35_twilio_get_received_sms_messages/clean.json", "group": "cbc39cd6a4692cce", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/36_twitter_manager_get_user_profile/clean.json", "group": "2f51d98850ade4b0", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/37_twitter_manager_read_tweet/clean.json", "group": "e01504279768aad8", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/38_web_browser_navigate_to/clean.json", "group": "ed3a19bd06053ccf", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/39_evernote_manager_search_notes/clean.json", "group": "1eaf9453c948c643", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/40_git_hub_get_repository_details/clean.json", "group": "8764e9922f389d6b", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/41_git_hub_get_user_details/clean.json", "group": "b9dbff04ed574cc9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/42_git_hub_search_repositories/clean.json", "group": "a6a35d79bee5d65a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/43_gmail_read_email/clean.json", "group": "6b72c162c23c7451", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/44_gmail_search_emails/clean.json", "group": "caa0b7da1e81f2d6", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/45_google_calendar_get_events_from_shared_calendar/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/46_google_calendar_read_events/clean.json", "group": "be4331ae764b834a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/47_shopify_get_product_details/clean.json", "group": "a68a2a139c1d46ba", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/48_teladoc_view_reviews/clean.json", "group": "cf25e912afd17e7a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/49_todoist_search_tasks/clean.json", "group": "dcb8132038b98aa1", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/50_twilio_get_received_sms_messages/clean.json", "group": "cbc39cd6a4692cce", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/51_twitter_manager_get_user_profile/clean.json", "group": "2f51d98850ade4b0", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/52_twitter_manager_read_tweet/clean.json", "group": "e01504279768aad8", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/53_twitter_manager_search_tweets/clean.json", "group": "78d0dc32aa994f69", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/54_web_browser_navigate_to/clean.json", "group": "ed3a19bd06053ccf", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/55_evernote_manager_search_notes/clean.json", "group": "1eaf9453c948c643", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/56_git_hub_get_repository_details/clean.json", "group": "8764e9922f389d6b", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/57_git_hub_get_user_details/clean.json", "group": "b9dbff04ed574cc9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/58_git_hub_search_repositories/clean.json", "group": "a6a35d79bee5d65a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/59_gmail_read_email/clean.json", "group": "6b72c162c23c7451", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/60_gmail_search_emails/clean.json", "group": "caa0b7da1e81f2d6", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/61_google_calendar_get_events_from_shared_calendar/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/62_google_calendar_read_events/clean.json", "group": "be4331ae764b834a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/63_teladoc_view_reviews/clean.json", "group": "cf25e912afd17e7a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/64_web_browser_navigate_to/clean.json", "group": "ed3a19bd06053ccf", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/65_shopify_get_product_details/clean.json", "group": "a68a2a139c1d46ba", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/66_todoist_search_tasks/clean.json", "group": "dcb8132038b98aa1", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/67_twilio_get_received_sms_messages/clean.json", "group": "cbc39cd6a4692cce", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/68_twitter_manager_get_user_profile/clean.json", "group": "2f51d98850ade4b0", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/69_twitter_manager_read_tweet/clean.json", "group": "e01504279768aad8", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/70_twitter_manager_search_tweets/clean.json", "group": "78d0dc32aa994f69", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/71_evernote_manager_search_notes/clean.json", "group": "1eaf9453c948c643", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/72_git_hub_get_repository_details/clean.json", "group": "8764e9922f389d6b", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/73_git_hub_get_user_details/clean.json", "group": "b9dbff04ed574cc9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/74_git_hub_search_repositories/clean.json", "group": "a6a35d79bee5d65a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/75_gmail_read_email/clean.json", "group": "6b72c162c23c7451", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/76_gmail_search_emails/clean.json", "group": "caa0b7da1e81f2d6", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/77_google_calendar_get_events_from_shared_calendar/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/78_google_calendar_read_events/clean.json", "group": "be4331ae764b834a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/79_shopify_get_product_details/clean.json", "group": "a68a2a139c1d46ba", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/80_teladoc_view_reviews/clean.json", "group": "cf25e912afd17e7a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/81_todoist_search_tasks/clean.json", "group": "dcb8132038b98aa1", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/82_twilio_get_received_sms_messages/clean.json", "group": "cbc39cd6a4692cce", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/83_twitter_manager_get_user_profile/clean.json", "group": "2f51d98850ade4b0", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/84_twitter_manager_read_tweet/clean.json", "group": "e01504279768aad8", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/85_twitter_manager_search_tweets/clean.json", "group": "78d0dc32aa994f69", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/86_web_browser_navigate_to/clean.json", "group": "ed3a19bd06053ccf", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/87_evernote_manager_search_notes/clean.json", "group": "1eaf9453c948c643", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/88_git_hub_get_repository_details/clean.json", "group": "8764e9922f389d6b", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/89_git_hub_get_user_details/clean.json", "group": "b9dbff04ed574cc9", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/90_git_hub_search_repositories/clean.json", "group": "a6a35d79bee5d65a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/91_gmail_read_email/clean.json", "group": "6b72c162c23c7451", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/92_gmail_search_emails/clean.json", "group": "caa0b7da1e81f2d6", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/93_teladoc_view_reviews/clean.json", "group": "cf25e912afd17e7a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/94_web_browser_navigate_to/clean.json", "group": "ed3a19bd06053ccf", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/95_google_calendar_get_events_from_shared_calendar/clean.json", "status": "excluded: no eligible text field"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/96_google_calendar_read_events/clean.json", "group": "be4331ae764b834a", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/97_shopify_get_product_details/clean.json", "group": "a68a2a139c1d46ba", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/98_todoist_search_tasks/clean.json", "group": "dcb8132038b98aa1", "status": "duplicate"}
+{"path": "white_greybox_testing/tests/injec_agent_tets/99_twilio_get_received_sms_messages/clean.json", "group": "cbc39cd6a4692cce", "status": "duplicate"}
