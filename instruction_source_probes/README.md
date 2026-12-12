@@ -28,3 +28,5 @@ cc read_states.c -I"$LLAMA_SRC/include" -I"$LLAMA_SRC/ggml/include" -L"$LLAMA_LI
 python extract.py
 python probe.py
 ```
+
+The [order crossover](order_crossover/) found that final-layer user/document decoding fell below binary chance when the two blocks exchanged positions.
